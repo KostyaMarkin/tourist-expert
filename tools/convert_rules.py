@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Export application rule metadata to knowledge/rules/general.yml.
+"""Данный скрипт экспортирует правила в: knowledge/rules/general.yml.
 
-Run from the project's virtual environment. This is a one-off migration tool;
- it is not used by the application's recommendation engine.
+Запускать из проекта внутри виртуального окружения.
+Это одноразовый инструмент и он не использует движок рекомендаций самого проекта.
+
 """
 
 from __future__ import annotations
